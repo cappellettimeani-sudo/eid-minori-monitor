@@ -1,0 +1,23 @@
+HTTP/2 200 
+date: Mon, 14 Dec 2026 00:39:51 GMT
+content-type: text/xml; charset=utf-8
+content-length: 17729
+server: nginx
+accept-ranges: bytes
+last-modified: Fri, 27 Nov 2026 11:38:42 GMT
+etag: "f33d68da8a759ebc428f44375b6aa152"
+set-cookie: csrftoken="/eFNEU9UP3uB4FVuiDzZK85MfCRmve4JGKnlASugZ3S2fvOq2QmkCVGa+bm7E4ruCNoBkzcBy/CeHguRZkQSKEJtcFzZ2fP9Zzvy9lTvVLU="; HttpOnly; Path=/; SameSite=strict; Secure
+cache-control: no-store, no-cache, must-revalidate, proxy-revalidate
+pragma: no-cache
+expires: 0
+strict-transport-security: max-age=15552000; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+x-permitted-cross-domain-policies: none
+content-security-policy: default-src 'none'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action *; script-src 'self'; style-src 'self'; img-src 'self' https://cdn.jsdelivr.net/gh/italia/spid-sp-access-button/src/production/img/; font-src 'self' data:; connect-src 'self'; media-src 'self'; frame-src 'self'; manifest-src 'self'
+cross-origin-resource-policy: same-site
+cross-origin-opener-policy: same-origin-allow-popups
+cross-origin-embedder-policy: unsafe-none
+permissions-policy: accelerometer=(), autoplay=(), bluetooth=(), camera=(), display-capture=(), document-domain=(), encrypted-media=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), idle-detection=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), speaker-selection=(), usb=(), web-share=(), xr-spatial-tracking=(), fullscreen=(self)
+

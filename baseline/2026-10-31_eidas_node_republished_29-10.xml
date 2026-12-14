@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='utf-8'?>
+<md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:spid="https://spid.gov.it/saml-extensions" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" entityID="https://idp-proxy.eid.gov.it/idpproxy/spitmetadata" ID="_03ffb129-e48a-40c7-b83b-d05dbd64ca84">
+  <ds:Signature Id="signature-7f56a518-0db7-40de-8c68-e59170ddc0d8">
+    <ds:SignedInfo>
+      <ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+      <ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+      <ds:Reference URI="#_03ffb129-e48a-40c7-b83b-d05dbd64ca84">
+        <ds:Transforms>
+          <ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+          <ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+        </ds:Transforms>
+        <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+        <ds:DigestValue>TrmWXmWS3bkthor3wLEBxXWMTiC71G7kDQT3ckbM58E=</ds:DigestValue>
+      </ds:Reference>
+    </ds:SignedInfo>
+    <ds:SignatureValue Id="signature_value-7f56a518-0db7-40de-8c68-e59170ddc0d8">dFieWbHO4qC7CzWmlWHjdpF/R0d2UH8zjRKYOjT9n8AUCYZ+u/IuSSi3eboZSR0XcrR5Len/wKZ5H86Bp3L71yrGqlvsEpsfcupoPZH0PD+ZFD8hx80jx2iMUytawlZebUUrxBkNGrLDTeIEnBcO9j5sLGlUj8QCpJyJYcwkqzzsDiiIAiereo/Otd1SkzPB8IqWctjpNsN4J70PZhGxurTp5rEmrwduKf/lD0nk5KLTxaMFV4Ur9ilf/jj9nxxrL70JLZZChS7ct9mPHdwxqYDTTIDpQmnOrbGmZZDiW3H6iD8OBTC6oBENJ5zje31dNRH3XuRemtiLI3MTT+XCd0+CIVH2hK6C6vZ/A0FoBqQCIlMaB4VGOu4ibnwGTyLmQOIa7LIa3dzwQTJRduQEfFWH+3rb8b6XcD/gaRQVBuB+5uhbNxwWEkvfLXtjwCF+Kw+3iDUYRKWq3bOWdI4Rjh/P+FK0tsJi9IYXWldjcdVlsF61JmEaP1+Ylrcq/dCF</ds:SignatureValue>
+    <ds:KeyInfo Id="key_info-7f56a518-0db7-40de-8c68-e59170ddc0d8">
+      <ds:X509Data>
+        <ds:X509Certificate>
+                    MIIE/zCCA2egAwIBAgIUDtzcQzPNJNElaD837h2aHCihpBkwDQYJKoZIhvcNAQELBQAwgYYxCzAJBgNVBAYTAklUMQ0wCwYDVQQIDARSb21hMQ0wCwYDVQQHDARSb21hMS0wKwYDVQQKDCRBZ2VuemlhIHBlciBsJ0l0YWxpYSBEaWdpdGFsZSAtIEFnSUQxKjAoBgNVBAMMIUlEUCBQcm94eSBTQU1MIE1ldGFkYXRhIFNpZ25hdHVyZTAeFw0yNjEwMjEwOTE0NDRaFw0yODEwMjAwOTE0NDRaMIGGMQswCQYDVQQGEwJJVDENMAsGA1UECAwEUm9tYTENMAsGA1UEBwwEUm9tYTEtMCsGA1UECgwkQWdlbnppYSBwZXIgbCdJdGFsaWEgRGlnaXRhbGUgLSBBZ0lEMSowKAYDVQQDDCFJRFAgUHJveHkgU0FNTCBNZXRhZGF0YSBTaWduYXR1cmUwggGiMA0GCSqGSIb3DQEBAQUAA4IBjwAwggGKAoIBgQCTv5Ft0cuXNrvyODt+pfEz5EhYXMxONNxI8IZ0BOZ0x/uZypbEXvqkRDciw1s4bJ1HeeMW140y7wxjNNAYDqB/haqTDlfcu2V2ZfXxd9RgGeLCZ0K1rk7EYFRHxgyUCoE3NJKtVjFIROvqqKQNV0jGKdx80Wu/UCFe6CeSQCVTdXjC6t9Fd8pE6NMX94dxgjHJCdI5d6rICy3L+Du0aGu5meTxwccxukhFEuUuwMZN9u1qvf5NLdUk72gB0tkb8OXjDj9GAFGA9IsKKM81E6tz3F6x2pJveT2oucU0X90ApmCChrZIiIvagCkNobFnWD3ktLuNzH/+mcSMXoelCqFA+4bSfsLVx7PKSLmpNtJeDksdE0dEEeDS5IsLMuYfEh5GHyKc4GdUHKyMQlL4snmg6bRpqL+1QP/3AUnQWTBYV5spb1xOYLB/ncXbf3fPdCJ3mTysHlcomMYoPgqNxgdoK/mnJ4jSW68t0yByUHCnQY7MyEN0/yARn0hAtdAikF8CAwEAAaNjMGEwHQYDVR0OBBYEFFfNdVoOY/hvOI1OEc1PP4cnSd1sMB8GA1UdIwQYMBaAFFfNdVoOY/hvOI1OEc1PP4cnSd1sMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgbAMA0GCSqGSIb3DQEBCwUAA4IBgQB9zFHSp+7tfqaE02lMKz5v+WVPNiXBgM5EkHtGQPxn7bZwEvlZVIT/nH20dAhgUqi3EdZeXIo1Oxx9QPruUVqATsxe+rCZfzVEOGzBqtX1kXeohyhKpc+6U2b6AMlUn639CAmQmjMhl+ARCs7nHk4Idi2InoRbkXDVlAE2dhiosZ377B/s1ChhCNPDPZjaZMVfFGXaGxfBiPOEqlBaXUtIMRVFl5JasI4ywCRNk/lG4Y2f/wp6iLvbsQanNJp5XrUb13TCizwhUDEtJxuL4Bewe/E4KGlRcr6AveEpIVHHtp6rsfFTJ/NkLR0/YR0S7nvl5isJV81oHmnKA/PAl7G1scwyaxx3IDol1s3JPU/9/nn3IaXL5lXr5iDySNRIbz/GY3ql+gG7cIGSYTMsinBQNRrggY8derP/nbR0qZI4ZAx53ktd5RZvYRGAw90v2U7HkCIkvT+fHLtyBwmmzPBRHUW6GDU/NaArlJMyxv3cw2NQ1q11AT7bb0+B5CgSZ8E=
+                </ds:X509Certificate>
+      </ds:X509Data>
+    </ds:KeyInfo>
+  </ds:Signature>
+  <md:SPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol" AuthnRequestsSigned="true" WantAssertionsSigned="true">
+    <md:KeyDescriptor use="signing">
+      <ds:KeyInfo>
+        <ds:X509Data>
+          <ds:X509Certificate>MIIE6zCCA1OgAwIBAgIUZtPVzytDi9XjIxsNqfXIGdbOBOswDQYJKoZIhvcNAQELBQAwfTELMAkGA1UEBhMCSVQxDTALBgNVBAgMBFJvbWExDTALBgNVBAcMBFJvbWExLTArBgNVBAoMJEFnZW56aWEgcGVyIGwnSXRhbGlhIERpZ2l0YWxlIC0gQWdJRDEhMB8GA1UEAwwYSURQIFByb3h5IFNBTUwgU2lnbmF0dXJlMB4XDTI2MTAxOTE1MDA1OFoXDTI4MTAxODE1MDA1OFowfTELMAkGA1UEBhMCSVQxDTALBgNVBAgMBFJvbWExDTALBgNVBAcMBFJvbWExLTArBgNVBAoMJEFnZW56aWEgcGVyIGwnSXRhbGlhIERpZ2l0YWxlIC0gQWdJRDEhMB8GA1UEAwwYSURQIFByb3h5IFNBTUwgU2lnbmF0dXJlMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAvPy0RvPqL42aTM/Zbc3SnktrtS217kH1KSbEU87rW6uuJtlgCqcMXO84j5VrV2ikSA+7Zpsla573AafyzollTGqCze7aLnEB6L6sfQ5PfPGCw2wwD+pQZNh/HxBanyOSZSbhi5Qcom4rBs0+3qFEsv92IqfCVhYvS6uaja/CQtu774YprUpWVmFWwGEY8OA731qGEmpzRL3SRnIZJ8lX8a+Fv/ADZDsbJ7Xj7mpMfSM7JiksBxCxXaawEq8aznoH6iNpIeFSonUZwhpv/jbLTmb9kRtwjtnvgWkkl4InRJiJp5F7sXgPCi5tvqQmN429za9XVnxInw89z3fNiGu8gXICEeLJEaZk5HFRlXUGrDJc6fbavLN4XZy+HFBGQN0GWkoqE0AjTxAvV4SgZo2btQ2MfFrdyz6nt/Lz8gK+aLfz1HOfVK7aDWvzq8egC9i1qMJcT8S1NYLDT6CFuNiXsXkFa2bc7w1OzQ9vwHdMmTWokzOPkPHha07eTv3U3OLZAgMBAAGjYzBhMB0GA1UdDgQWBBSpI8M+sdPu3WfBBU8eQTVn5jFOHjAfBgNVHSMEGDAWgBSpI8M+sdPu3WfBBU8eQTVn5jFOHjAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAYEAc5/+yaNhZG6V27WDwpWHSuQpZanZtPX3nJNmKyNAUaDVg3fnOwUmd1HA2mHbYwThEhCiowO+SNhZ8wcC28VXHrM+dBlJVPKfbS7NyBONSAN2rfFj5V7i93ZhU2+QozYbYx4SwkF9jb/4FIPd1qc6zE8qRGw9yly/UR28LxsrY96g3YM+wWbTcIBZ4pGUWsPisYuFo1nlu9fEL4HiNRHP+T1Jrt7gjt62d0fvye9xX6bltKMe6p2MOT9R4U1s+znI29xqcCjxHE4MTlLEr3avsf3sejgF5GFtez0cMS1fujJ+oImuPsMODCwVVQH/Czi8adxAybdgP7njKBfZ5QRZ7M0O0qs4Nq/wRMw8VfbNI68rwI7kw/tAQiBJC8kSM7CdIIDAROqUFV88wwOc5NYaP5e81eni7qUJEGRhLD2a09xkC3ixmhVgoELqrSiBP09UgjWVhwASh7T7n0HUyirXYpw/pjUpJyOQHdQRAsQ9Q4ODwx87iQtr7sZA9nPXQmB9</ds:X509Certificate>
+        </ds:X509Data>
+      </ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://idp-proxy.eid.gov.it/idpproxy/spidlogoutresponse"/>
+    <md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://idp-proxy.eid.gov.it/idpproxy/spidlogoutresponse"/>
+    <md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:transient</md:NameIDFormat>
+    <md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://idp-proxy.eid.gov.it/idpproxy/spidresponse" index="0" isDefault="true"/>
+    <md:AttributeConsumingService index="0">
+      <md:ServiceName xml:lang="it">Tutti gli attributi PF</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Nome"/>
+      <md:RequestedAttribute Name="familyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Cognome"/>
+      <md:RequestedAttribute Name="dateOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Data di nascita"/>
+      <md:RequestedAttribute Name="placeOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Luogo di Nascita"/>
+      <md:RequestedAttribute Name="address" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Recapito"/>
+      <md:RequestedAttribute Name="gender" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Sesso"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="1">
+      <md:ServiceName xml:lang="it">Identificazione personale PF</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Nome"/>
+      <md:RequestedAttribute Name="familyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Cognome"/>
+      <md:RequestedAttribute Name="dateOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Data di nascita"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="2">
+      <md:ServiceName xml:lang="it">Identificazione personale estesa 1 PF</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Nome"/>
+      <md:RequestedAttribute Name="familyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Cognome"/>
+      <md:RequestedAttribute Name="dateOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Data di nascita"/>
+      <md:RequestedAttribute Name="gender" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Sesso"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="3">
+      <md:ServiceName xml:lang="it">Identificazione personale estesa 2 PF</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Nome"/>
+      <md:RequestedAttribute Name="familyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Cognome"/>
+      <md:RequestedAttribute Name="dateOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Data di nascita"/>
+      <md:RequestedAttribute Name="placeOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Luogo di Nascita"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="4">
+      <md:ServiceName xml:lang="it">Identificazione personale estesa 3 PF</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Nome"/>
+      <md:RequestedAttribute Name="familyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Cognome"/>
+      <md:RequestedAttribute Name="dateOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Data di nascita"/>
+      <md:RequestedAttribute Name="address" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Recapito"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="5">
+      <md:ServiceName xml:lang="it">Identificazione personale estesa 4 PF</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Nome"/>
+      <md:RequestedAttribute Name="familyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Cognome"/>
+      <md:RequestedAttribute Name="dateOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Data di nascita"/>
+      <md:RequestedAttribute Name="placeOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Luogo di Nascita"/>
+      <md:RequestedAttribute Name="address" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Recapito"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="6">
+      <md:ServiceName xml:lang="it">Identificazione personale estesa 5 PF</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Nome"/>
+      <md:RequestedAttribute Name="familyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Cognome"/>
+      <md:RequestedAttribute Name="dateOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Data di nascita"/>
+      <md:RequestedAttribute Name="placeOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Luogo di Nascita"/>
+      <md:RequestedAttribute Name="gender" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Sesso"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="7">
+      <md:ServiceName xml:lang="it">Identificazione personale estesa 6 PF</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Nome"/>
+      <md:RequestedAttribute Name="familyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Cognome"/>
+      <md:RequestedAttribute Name="dateOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Data di nascita"/>
+      <md:RequestedAttribute Name="address" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Recapito"/>
+      <md:RequestedAttribute Name="gender" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Sesso"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="8">
+      <md:ServiceName xml:lang="it">Identificazione personale 7 PF</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Nome"/>
+      <md:RequestedAttribute Name="familyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Cognome"/>
+      <md:RequestedAttribute Name="dateOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Data di nascita"/>
+      <md:RequestedAttribute Name="fiscalNumber" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice Fiscale"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="9">
+      <md:ServiceName xml:lang="it">Identificazione persona legale mandatory eIDAS PG</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="companyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="denominazione/ragione sociale"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="10">
+      <md:ServiceName xml:lang="it">Identificazione persona legale estesa 1 PG</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="companyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="denominazione/ragione sociale"/>
+      <md:RequestedAttribute Name="ivaCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="P.IVA"/>
+      <md:RequestedAttribute Name="registeredOffice" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="sede legale"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="11">
+      <md:ServiceName xml:lang="it">Identificazione persona legale estesa 2 PG</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="companyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="denominazione/ragione sociale"/>
+      <md:RequestedAttribute Name="ivaCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="P.IVA"/>
+    </md:AttributeConsumingService>
+    <md:AttributeConsumingService index="12">
+      <md:ServiceName xml:lang="it">Identificazione persona legale estesa 3 PG</md:ServiceName>
+      <md:RequestedAttribute Name="spidCode" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="Codice identificativo"/>
+      <md:RequestedAttribute Name="companyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="denominazione/ragione sociale"/>
+      <md:RequestedAttribute Name="registeredOffice" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" FriendlyName="sede legale"/>
+    </md:AttributeConsumingService>
+  </md:SPSSODescriptor>
+  <md:Organization>
+    <md:OrganizationName xml:lang="it">Agenzia per l'Italia Digitale - AgID</md:OrganizationName>
+    <md:OrganizationDisplayName xml:lang="it">Agenzia per l'Italia Digitale - AgID</md:OrganizationDisplayName>
+    <md:OrganizationURL xml:lang="it">https://www.agid.gov.it</md:OrganizationURL>
+  </md:Organization>
+  <md:ContactPerson contactType="other">
+    <md:Extensions>
+      <spid:Public/>
+      <spid:IPACode>agid</spid:IPACode>
+    </md:Extensions>
+    <md:Company>Agenzia per l'Italia Digitale - AgID</md:Company>
+    <md:EmailAddress>servicedeskeidas@agid.gov.it</md:EmailAddress>
+    <md:TelephoneNumber>+39 (06) 8526 41</md:TelephoneNumber>
+  </md:ContactPerson>
+</md:EntityDescriptor>
