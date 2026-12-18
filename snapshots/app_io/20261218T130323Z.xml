@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<EntityDescriptor xmlns="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" entityID="https://app-backend.io.italia.it" ID="https___app_backend_io_italia_it"><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI="#https___app_backend_io_italia_it"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>GRxxuSiJa5tsQ11p01Vtoo/QgTCAM/GKCGoVtap+ieA=</DigestValue></Reference></SignedInfo><SignatureValue>RC7Ghbg/uDd+1796gbzHvZ86oh9LM992qAx6mjOktC88C95MzzpOR0rzdKu2A65Dk4PQbm9SNrHk/dGDmoB/RcPA05rpFJokh//I9EvazTjtZyX8Si26qrdfpPKRyMJBkVKKyF/8d9EpFtJxTt/Feys6jsHtqG1GeJoBiCmx83EL2K4HpTSwOk1fTFtAJcCCVmh1iF0xUE/nPeS/fhbfnP1X3yz+wazcYkioirxz8qOrAEY2EGzhb72+oNGFUmutd0UNUOyj/xBabQU/QH0ClAi234peI7DBrgQIBU9Wbe8sPduMoC/UPL2VzwHrQkYdKA07GdgiVx2cYMmwYxKFBRQ2h56uaGgcIWLS8sMQ27sutRIsZU6Q0pwNx/fuVg0tsNzdk5qGb5xQWYnaU4Tx6cLd0Z5bBv4kG3hzI3OJ4GGVQCa8zVRydPdsZYA+rjHxLda/+W78keWqlZOigJkvvWLYtq340jU3XzCv489MkIPhyHUxeuku4HPRPMzoljgnkszO8PDB77vp3+Fhg4psJnMpBH3W1zyuHlX1wLOFvA9jv4fUSfKGf+w9lNOpTrJEeU9yGj3H7SpY2dphPq1ZeouMPXU43/ktwMdgInhE3pjxu9hNof4MyK2OSwdyWsO8m6cUtdkXQujSa7KeCyYGFMxkFClIuf0hNPhTWCMu1+Y=</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIHoTCCBYmgAwIBAgIIE3wwNw+LNVswDQYJKoZIhvcNAQENBQAwgeUxCzAJBgNV
+BAYTAklUMQ0wCwYDVQQHDARSb21lMSYwJAYDVQQKDB1BZ2VuemlhIHBlciBsJ0l0
+YWxpYSBEaWdpdGFsZTEsMCoGA1UECwwjU2Vydml6aW8gQWNjcmVkaXRhbWVudG8g
+ZSBWaWdpbGFuemExKjAoBgNVBAMMIVByb2dldHRvIFNQSUQgLSBTb2dnZXR0aV9w
+dWJibGljaTEpMCcGCSqGSIb3DQEJARYacHJvdG9jb2xsb0BwZWMuYWdpZC5nb3Yu
+aXQxGjAYBgNVBAUTEVZBVElULTk3NzM1MDIwNTg0MB4XDTIwMDIyODAwMDAwMFoX
+DTM1MDIyNzIzNTk1OVowgacxCzAJBgNVBAYTAklUMQ4wDAYDVQQIDAVJdGFseTEN
+MAsGA1UEBwwEUm9tZTEXMBUGA1UECgwOUGFnbyBQQSBTLnAuQS4xITAfBgNVBAMM
+GGFwcC1iYWNrZW5kLmlvLml0YWxpYS5pdDEhMB8GCSqGSIb3DQEJARYSc3BpZC1h
+ZG1AcGFnb3BhLml0MRowGAYDVQQFExFWQVRJVC0xNTM3NjM3MTAwOTCCAiIwDQYJ
+KoZIhvcNAQEBBQADggIPADCCAgoCggIBAL1YQlH2O4kpuA8XX/C01OhAastHrGoR
+m8tYhBGJDWdnC8ctAvGRuVFtQChB0Ct7XPmQaaBQWkDX+XNy3l3UCDnx7zAIJuVA
+9EIlWEyyTFrNf+yO4VlmKsVg+Hib4IKMgduoaj+twTpSi0DiG1nAs24kboLPqewu
+wbJIejnYh4NdNPdgpsh5eT2gSWjgQhpe6vl1iRK+G/MLLJC2PA0MtG2W2nsz6+iE
+gBws8ZvcL1j0cLZKTxqM7BVsPd0Qb56PMWolM0rcne8AQlLnz8oCn3OaQF1dCFI5
+tKejxB8Xy2rV5oWK6tq8zvsF5xE/v1H3f7LbFXOhHYn2hx0SEZyQYeL7kc4QgNWN
+zqA7USC4AEgOkdyoQ3+5B+VwRuQ/GrNcGDJHaHAWsYsuzTPzX7VS3EQy+H9Vrkry
+XPVqNT0ON560qOOHPkbUJZfM8bq/Y+4tNhKz4oX7jfPui6CV0EDBY0m9saeHpB5w
+m5pwepM2DGqnhQn2hqJFdsvOG1tyt0knPAk0Prqne4p+q8Eldd2qcoJR+MjH2Zet
+Z+2jJ7RZXt2dbQ4DJLWfJ8O4lLnVw1WhCsobvIYyypfQn4MbirXMxGZAuO4DSVMT
+imrKoeJUz9N/Ohj/SU/p+zfNA45h+o1/SNZOxk6uYOa7bh4qbSsWI9pYWTufWn8Y
+oZetbZnJnemzAgMBAAGjggGPMIIBizAMBgNVHRMBAf8EAjAAMB0GA1UdDgQWBBT4
+wk9VVl8AEnNe6e52ztZN6ykONTAfBgNVHSMEGDAWgBQ8u23rHv2dbsvuVObqOdWJ
+oEfXNDAOBgNVHQ8BAf8EBAMCBsAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwQgYDVR0f
+BDswOTA3oDWgM4YxaHR0cHM6Ly9laWRhcy5hZ2lkLmdvdi5pdC9jcmwvY3JsX1NQ
+SURfUHViX1NBLmNybDA3BggrBgEFBQcBAQQrMCkwJwYIKwYBBQUHMAGGG2h0dHBz
+Oi8vb2NzcF9TQS5hZ2lkLmdvdi5pdDCBmAYDVR0gBIGQMIGNMEwGAytMEDBFMEMG
+CCsGAQUFBwIBFjdodHRwczovL2VpZGFzLmFnaWQuZ292Lml0L2Nwcy9BZ0lEX2VJ
+REFTX3Jvb3RDQV9jcHMucGRmMD0GBitMEAQCAjAzMDEGCCsGAQUFBwICMCUaI0Nl
+cnRpZmljYXRpIEFnZ3JlZ2F0b3JpIFNQIHB1YmJsaWNpMA0GCSqGSIb3DQEBDQUA
+A4ICAQBllVpw4hsJOHN1JM4MXsB7V7GGR2GcPArSd2jui7a9puVecfUzOSn5t6+8
+5D/cLpTGTrU6C0E1waXQBlBNPv0eRSoNqT127j5cdvb1Peh7O+ua4lrmDHzpBZ5B
+dpUVM/7aalEBWQwBtii7P+u3tdbA3aslUc3P7Iow720qcdRNr/fn2zHMESlIYn4M
+fW+Ek8ImeYItX2hBgLaG/ePutjoWym6cbGUdZ8eYePZ5yhKGxoIMr/WecKQ3J3Pc
+vb7YICDTETZ+O+w/kgzgAktv15lTx80JsnvnBqHy/bLbqS9pnDgFstGdFPtPibCW
+/djBHY2ZO4ZggFL/77LjHPM0aaXIsprKhRJ4XysILSrBBqyNCk1tuXVE9JvIQ7ti
+QtTyxBrvv04nucx3Cu8Ugf7z40vaOoS0owpFCqXC+Q/c4bLiz2krKhyCh7Et4Pk8
+bn351/423PwA/VwsHKtmAIJHxxRRP1tFn+NDqC/opczZCW6YU2StSpuQtMV9qk/Y
+jR4Z8IUj195Br/U91CGNp10kc8BCLHi3Z5XSnc86aw2cCAAH6uy/ys1tXwisfwLs
+UaOmu7LD2aVlS+mPpfYrjI5TnC7/FTKBNnMgAiLQg3JCOJ55DW4eWzR6LBwB4fPW
+Kn4SRSS1LgQAbDZAYxwddvhHAqb+oWNvbZmMv8k4pz3L33ru9w==
+</X509Certificate></X509Data></KeyInfo></Signature>
+  <SPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol" AuthnRequestsSigned="true" WantAssertionsSigned="true">
+    <KeyDescriptor use="signing">
+      <ds:KeyInfo>
+        <ds:X509Data>
+          <ds:X509Certificate>MIIHoTCCBYmgAwIBAgIIE3wwNw+LNVswDQYJKoZIhvcNAQENBQAwgeUxCzAJBgNV
+BAYTAklUMQ0wCwYDVQQHDARSb21lMSYwJAYDVQQKDB1BZ2VuemlhIHBlciBsJ0l0
+YWxpYSBEaWdpdGFsZTEsMCoGA1UECwwjU2Vydml6aW8gQWNjcmVkaXRhbWVudG8g
+ZSBWaWdpbGFuemExKjAoBgNVBAMMIVByb2dldHRvIFNQSUQgLSBTb2dnZXR0aV9w
+dWJibGljaTEpMCcGCSqGSIb3DQEJARYacHJvdG9jb2xsb0BwZWMuYWdpZC5nb3Yu
+aXQxGjAYBgNVBAUTEVZBVElULTk3NzM1MDIwNTg0MB4XDTIwMDIyODAwMDAwMFoX
+DTM1MDIyNzIzNTk1OVowgacxCzAJBgNVBAYTAklUMQ4wDAYDVQQIDAVJdGFseTEN
+MAsGA1UEBwwEUm9tZTEXMBUGA1UECgwOUGFnbyBQQSBTLnAuQS4xITAfBgNVBAMM
+GGFwcC1iYWNrZW5kLmlvLml0YWxpYS5pdDEhMB8GCSqGSIb3DQEJARYSc3BpZC1h
+ZG1AcGFnb3BhLml0MRowGAYDVQQFExFWQVRJVC0xNTM3NjM3MTAwOTCCAiIwDQYJ
+KoZIhvcNAQEBBQADggIPADCCAgoCggIBAL1YQlH2O4kpuA8XX/C01OhAastHrGoR
+m8tYhBGJDWdnC8ctAvGRuVFtQChB0Ct7XPmQaaBQWkDX+XNy3l3UCDnx7zAIJuVA
+9EIlWEyyTFrNf+yO4VlmKsVg+Hib4IKMgduoaj+twTpSi0DiG1nAs24kboLPqewu
+wbJIejnYh4NdNPdgpsh5eT2gSWjgQhpe6vl1iRK+G/MLLJC2PA0MtG2W2nsz6+iE
+gBws8ZvcL1j0cLZKTxqM7BVsPd0Qb56PMWolM0rcne8AQlLnz8oCn3OaQF1dCFI5
+tKejxB8Xy2rV5oWK6tq8zvsF5xE/v1H3f7LbFXOhHYn2hx0SEZyQYeL7kc4QgNWN
+zqA7USC4AEgOkdyoQ3+5B+VwRuQ/GrNcGDJHaHAWsYsuzTPzX7VS3EQy+H9Vrkry
+XPVqNT0ON560qOOHPkbUJZfM8bq/Y+4tNhKz4oX7jfPui6CV0EDBY0m9saeHpB5w
+m5pwepM2DGqnhQn2hqJFdsvOG1tyt0knPAk0Prqne4p+q8Eldd2qcoJR+MjH2Zet
+Z+2jJ7RZXt2dbQ4DJLWfJ8O4lLnVw1WhCsobvIYyypfQn4MbirXMxGZAuO4DSVMT
+imrKoeJUz9N/Ohj/SU/p+zfNA45h+o1/SNZOxk6uYOa7bh4qbSsWI9pYWTufWn8Y
+oZetbZnJnemzAgMBAAGjggGPMIIBizAMBgNVHRMBAf8EAjAAMB0GA1UdDgQWBBT4
+wk9VVl8AEnNe6e52ztZN6ykONTAfBgNVHSMEGDAWgBQ8u23rHv2dbsvuVObqOdWJ
+oEfXNDAOBgNVHQ8BAf8EBAMCBsAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwQgYDVR0f
+BDswOTA3oDWgM4YxaHR0cHM6Ly9laWRhcy5hZ2lkLmdvdi5pdC9jcmwvY3JsX1NQ
+SURfUHViX1NBLmNybDA3BggrBgEFBQcBAQQrMCkwJwYIKwYBBQUHMAGGG2h0dHBz
+Oi8vb2NzcF9TQS5hZ2lkLmdvdi5pdDCBmAYDVR0gBIGQMIGNMEwGAytMEDBFMEMG
+CCsGAQUFBwIBFjdodHRwczovL2VpZGFzLmFnaWQuZ292Lml0L2Nwcy9BZ0lEX2VJ
+REFTX3Jvb3RDQV9jcHMucGRmMD0GBitMEAQCAjAzMDEGCCsGAQUFBwICMCUaI0Nl
+cnRpZmljYXRpIEFnZ3JlZ2F0b3JpIFNQIHB1YmJsaWNpMA0GCSqGSIb3DQEBDQUA
+A4ICAQBllVpw4hsJOHN1JM4MXsB7V7GGR2GcPArSd2jui7a9puVecfUzOSn5t6+8
+5D/cLpTGTrU6C0E1waXQBlBNPv0eRSoNqT127j5cdvb1Peh7O+ua4lrmDHzpBZ5B
+dpUVM/7aalEBWQwBtii7P+u3tdbA3aslUc3P7Iow720qcdRNr/fn2zHMESlIYn4M
+fW+Ek8ImeYItX2hBgLaG/ePutjoWym6cbGUdZ8eYePZ5yhKGxoIMr/WecKQ3J3Pc
+vb7YICDTETZ+O+w/kgzgAktv15lTx80JsnvnBqHy/bLbqS9pnDgFstGdFPtPibCW
+/djBHY2ZO4ZggFL/77LjHPM0aaXIsprKhRJ4XysILSrBBqyNCk1tuXVE9JvIQ7ti
+QtTyxBrvv04nucx3Cu8Ugf7z40vaOoS0owpFCqXC+Q/c4bLiz2krKhyCh7Et4Pk8
+bn351/423PwA/VwsHKtmAIJHxxRRP1tFn+NDqC/opczZCW6YU2StSpuQtMV9qk/Y
+jR4Z8IUj195Br/U91CGNp10kc8BCLHi3Z5XSnc86aw2cCAAH6uy/ys1tXwisfwLs
+UaOmu7LD2aVlS+mPpfYrjI5TnC7/FTKBNnMgAiLQg3JCOJ55DW4eWzR6LBwB4fPW
+Kn4SRSS1LgQAbDZAYxwddvhHAqb+oWNvbZmMv8k4pz3L33ru9w==
+</ds:X509Certificate>
+        </ds:X509Data>
+      </ds:KeyInfo>
+    </KeyDescriptor>
+    <SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://app-backend.io.italia.it/slo"/>
+    <NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:transient</NameIDFormat>
+    <AssertionConsumerService index="0" isDefault="true" Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://app-backend.io.italia.it/assertionConsumerService"/>
+    <AttributeConsumingService index="0">
+      <ServiceName xml:lang="it">IO - l'app dei servizi pubblici BETA</ServiceName>
+      <RequestedAttribute FriendlyName="Email" Name="email" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+      <RequestedAttribute FriendlyName="Nome" Name="name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+      <RequestedAttribute FriendlyName="Cognome" Name="familyName" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+      <RequestedAttribute FriendlyName="Codice fiscale" Name="fiscalNumber" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+      <RequestedAttribute FriendlyName="Data di nascita" Name="dateOfBirth" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic"/>
+    </AttributeConsumingService>
+  </SPSSODescriptor>
+  <Organization>
+    <OrganizationName xml:lang="it">PagoPA S.p.A.</OrganizationName>
+    <OrganizationDisplayName xml:lang="it">IO - l'app dei servizi pubblici BETA</OrganizationDisplayName>
+    <OrganizationURL xml:lang="it">https://io.italia.it</OrganizationURL>
+  </Organization>
+</EntityDescriptor>
