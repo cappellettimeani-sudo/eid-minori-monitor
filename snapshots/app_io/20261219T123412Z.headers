@@ -1,0 +1,25 @@
+# fetched 2026-12-19T12:34:12Z from https://app-backend.io.italia.it/metadata
+# HTTP 200
+# sha256 1f26fbfb308a5e12b66d985fec308fdb5b66a04fe37fed46ca5884da40975585
+Date: Sat, 19 Dec 2026 12:34:14 GMT
+Content-Type: application/xml; charset=utf-8
+Content-Length: 8841
+Connection: close
+ETag: W/"2289-y/E9JlcTJgmxa1RLBj/YZbRFSlA"
+Set-Cookie: TiPMix=96.85571420590482; path=/; HttpOnly; Domain=io-p-weu-session-manager-app-03.azurewebsites.net; Max-Age=3600; Secure; SameSite=None
+Set-Cookie: x-ms-routing-name=self; path=/; HttpOnly; Domain=io-p-weu-session-manager-app-03.azurewebsites.net; Max-Age=3600; Secure; SameSite=None
+Set-Cookie: TiPMix=1.1419391107435728; path=/; HttpOnly; Domain=io-p-weu-session-manager-app-03.azurewebsites.net; Max-Age=3600
+Set-Cookie: x-ms-routing-name=self; path=/; HttpOnly; Domain=io-p-weu-session-manager-app-03.azurewebsites.net; Max-Age=3600
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+request-context: appId=cid-v1:2a5ffa17-99f9-4d9b-a253-18dba6759d94
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Origin-Agent-Cluster: ?1
+Referrer-Policy: no-referrer
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 0
