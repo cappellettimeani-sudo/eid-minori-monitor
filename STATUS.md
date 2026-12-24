@@ -1,11 +1,11 @@
 # Status of the age limit in Italy's SPID metadata
 
-Last check: **2026-12-23T14:05:15Z UTC**. This file is rewritten automatically after every check.
+Last check: **2026-12-24T14:07:16Z UTC**. This file is rewritten automatically after every check.
 
 | File | Last check | HTTP | spid:AgeLimit | AssertionConsumerService | DigestValue | SHA-256 (first 16) |
 |---|---|---|---|---|---|---|
-| [eidas_node](https://idp-proxy.eid.gov.it/idpproxy/spitmetadata) | 2026-12-23T14:05:15Z | 200 | **missing** (0) | 1 | `TrmWXmWS3bkthor3wLEBxXWMTiC71G7kDQT3ckbM58E=` | `1db73690c12b2c57` |
-| [app_io](https://app-backend.io.italia.it/metadata) | 2026-12-23T14:05:15Z | 200 | **missing** (0) | 1 | `GRxxuSiJa5tsQ11p01Vtoo/QgTCAM/GKCGoVtap+ieA=` | `1f26fbfb308a5e12` |
+| [eidas_node](https://idp-proxy.eid.gov.it/idpproxy/spitmetadata) | 2026-12-24T14:07:16Z | 403 | download failed (HTTPError 403). Last successful check: 2026-12-23T14:05:15Z, spid:AgeLimit 0. | | | |
+| [app_io](https://app-backend.io.italia.it/metadata) | 2026-12-24T14:07:16Z | 200 | **missing** (0) | 1 | `GRxxuSiJa5tsQ11p01Vtoo/QgTCAM/GKCGoVtap+ieA=` | `1f26fbfb308a5e12` |
 
 ## Content history
 
@@ -21,11 +21,11 @@ Each line is a distinct version of a file (by DigestValue), with the first and l
 
 | First seen (UTC) | Last seen (UTC) | Checks | spid:AgeLimit | DigestValue | Snapshot |
 |---|---|---|---|---|---|
-| 2026-12-14T01:25:31Z | 2026-12-23T14:05:15Z | 11 | 0 | `GRxxuSiJa5tsQ11p01Vtoo/QgTCAM/GKCGoVtap+ieA=` | [first copy](snapshots/app_io/20261214T012531Z.xml) |
+| 2026-12-14T01:25:31Z | 2026-12-24T14:07:16Z | 12 | 0 | `GRxxuSiJa5tsQ11p01Vtoo/QgTCAM/GKCGoVtap+ieA=` | [first copy](snapshots/app_io/20261214T012531Z.xml) |
 
 ## Failed downloads
 
-9 failed download(s) logged so far. See `data/log.csv` (column `error`).
+10 failed download(s) logged so far. See `data/log.csv` (column `error`).
 
 ## How to read this
 
