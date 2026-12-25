@@ -1,11 +1,11 @@
 # Status of the age limit in Italy's SPID metadata
 
-Last check: **2026-12-24T14:07:16Z UTC**. This file is rewritten automatically after every check.
+Last check: **2026-12-25T14:05:11Z UTC**. This file is rewritten automatically after every check.
 
 | File | Last check | HTTP | spid:AgeLimit | AssertionConsumerService | DigestValue | SHA-256 (first 16) |
 |---|---|---|---|---|---|---|
-| [eidas_node](https://idp-proxy.eid.gov.it/idpproxy/spitmetadata) | 2026-12-24T14:07:16Z | 403 | download failed (HTTPError 403). Last successful check: 2026-12-23T14:05:15Z, spid:AgeLimit 0. | | | |
-| [app_io](https://app-backend.io.italia.it/metadata) | 2026-12-24T14:07:16Z | 200 | **missing** (0) | 1 | `GRxxuSiJa5tsQ11p01Vtoo/QgTCAM/GKCGoVtap+ieA=` | `1f26fbfb308a5e12` |
+| [eidas_node](https://idp-proxy.eid.gov.it/idpproxy/spitmetadata) | 2026-12-25T14:05:11Z | 200 | **missing** (0) | 1 | `TrmWXmWS3bkthor3wLEBxXWMTiC71G7kDQT3ckbM58E=` | `655d0243987c85b9` |
+| [app_io](https://app-backend.io.italia.it/metadata) | 2026-12-25T14:05:11Z | 200 | **missing** (0) | 1 | `GRxxuSiJa5tsQ11p01Vtoo/QgTCAM/GKCGoVtap+ieA=` | `1f26fbfb308a5e12` |
 
 ## Content history
 
@@ -15,13 +15,13 @@ Each line is a distinct version of a file (by DigestValue), with the first and l
 
 | First seen (UTC) | Last seen (UTC) | Checks | spid:AgeLimit | DigestValue | Snapshot |
 |---|---|---|---|---|---|
-| 2026-12-17T13:30:41Z | 2026-12-23T14:05:15Z | 2 | 0 | `TrmWXmWS3bkthor3wLEBxXWMTiC71G7kDQT3ckbM58E=` | [first copy](snapshots/eidas_node/20261217T133041Z.xml) |
+| 2026-12-17T13:30:41Z | 2026-12-25T14:05:11Z | 3 | 0 | `TrmWXmWS3bkthor3wLEBxXWMTiC71G7kDQT3ckbM58E=` | [first copy](snapshots/eidas_node/20261217T133041Z.xml) |
 
 ### app_io
 
 | First seen (UTC) | Last seen (UTC) | Checks | spid:AgeLimit | DigestValue | Snapshot |
 |---|---|---|---|---|---|
-| 2026-12-14T01:25:31Z | 2026-12-24T14:07:16Z | 12 | 0 | `GRxxuSiJa5tsQ11p01Vtoo/QgTCAM/GKCGoVtap+ieA=` | [first copy](snapshots/app_io/20261214T012531Z.xml) |
+| 2026-12-14T01:25:31Z | 2026-12-25T14:05:11Z | 13 | 0 | `GRxxuSiJa5tsQ11p01Vtoo/QgTCAM/GKCGoVtap+ieA=` | [first copy](snapshots/app_io/20261214T012531Z.xml) |
 
 ## Failed downloads
 
